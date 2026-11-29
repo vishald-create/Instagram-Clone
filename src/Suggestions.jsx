@@ -8,12 +8,12 @@ function Suggestions() {
 
   useEffect(()=>{
 
-    fetch('http://localhost:3000/profile')
+    fetch('https://instagram-clone-backend-f269.onrender.com/profile')
     .then((data) => data.json())
     .then((data) => setProfile(data))
     .catch((err) => console.log(err))
 
-    fetch('http://localhost:3000/suggestions')
+    fetch('https://instagram-clone-backend-f269.onrender.com/suggestions')
       .then((data) => data.json())
       .then((data) => setSuggestions(data))
       .catch((err) => console.log(err));
@@ -21,7 +21,7 @@ function Suggestions() {
   },[]);
   
   const handleFollow = async (id,username) => {
-    axios.post('http://localhost:3000/followers',{"id":id,"username":username})
+    axios.post('https://instagram-clone-backend-f269.onrender.com/followers',{"id":id,"username":username})
     .then(alert('followed'))
     .catch(err => console.log(err))
   }

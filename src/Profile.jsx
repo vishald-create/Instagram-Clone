@@ -12,14 +12,14 @@ function Profile() {
     
     useEffect(() => {
       axios
-        .get("http://localhost:3000/profile")
+        .get("https://instagram-clone-backend-f269.onrender.com/profile")
         .then((data) => {
           setProfile(data.data);
         })
         .catch((err) => console.log(err));
 
       axios
-        .get("http://localhost:3000/followers")
+        .get("https://instagram-clone-backend-f269.onrender.com/followers")
         .then((data) => {
           setFollowers(data.data);
         })
@@ -34,13 +34,13 @@ function Profile() {
     }
 
     const HandleUpdate = async () => {
-        axios.put("http://localhost:3000/profile",profile)
+        axios.put("https://instagram-clone-backend-f269.onrender.com/profile",profile)
         .then(console.log("Updated"))
         .catch(err => console.log(err));
     }
 
     const handleUnFollow = async (id) => {
-        axios.delete(`http://localhost:3000/followers/${id}`)
+        axios.delete(`https://instagram-clone-backend-f269.onrender.com/followers/${id}`)
         .then(alert("unfollowed"))
         .then(setUnfollowed(!unfollowed))
         .catch(err => console.log(err))

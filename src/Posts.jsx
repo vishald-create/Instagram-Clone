@@ -4,7 +4,7 @@ function Posts() {
   const [posts, setPosts] = useState([]);
 
   useEffect(() => {
-    fetch("http://localhost:3000/posts")
+    fetch("https://instagram-clone-backend-f269.onrender.com/posts")
       .then((data) => data.json())
       .then((data) => {
         console.log(data);

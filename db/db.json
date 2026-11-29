@@ -129,6 +129,11 @@
       "image": "/assets/Story-3.jpg"
     }
   ],
-  "followers": [],
+  "followers": [
+    {
+      "id": "102",
+      "username": "_smith"
+    }
+  ],
   "$schema": "./node_modules/json-server/schema.json"
 }
